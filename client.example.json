@@ -1,0 +1,6 @@
+{
+  "mailbox": "\\\\YOUR-SERVER\\YourPrivateShare$",
+  "year": 2027,
+  "models": ["demo"],
+  "expectedHost": "YOUR-SERVER"
+}

@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "dependencies": {
+    "net10.0-windows7.0": {
+      "Nice3point.Revit.Api.RevitAPI": {
+        "type": "Direct",
+        "requested": "[2027.0.0, )",
+        "resolved": "2027.0.0",
+        "contentHash": "Vz/Lwx7Up7VJfBrT5FWmrrCRJGBfReXBiWwu9a1UH3n3lDkfuJDptP+Fioo+EBjJOZ0h3DwEgvo4ogVzE5SoGg=="
+      },
+      "Nice3point.Revit.Api.RevitAPIUI": {
+        "type": "Direct",
+        "requested": "[2027.0.0, )",
+        "resolved": "2027.0.0",
+        "contentHash": "BP8I8eaRgSKwf1Z+hctW3AIdGS7VdhCszfJ9vR4KuILR3jVERTCFxAXfFlQ1vSZ5l63Ymm+xizJRxB732fo3fQ=="
+      }
+    }
+  }
+}
